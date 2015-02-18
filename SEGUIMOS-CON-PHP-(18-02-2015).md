@@ -37,4 +37,24 @@ http://192.168.1.85/IFCT0509 (Esto es la IP del servidor donde lo tenemos alojad
 Si está todo correcto nos debe aparecer lo siguiente:  
 
 
-![](http://grabilla.com/05212-1adb0c7f-ede9-4dc3-acdb-0b07ea1eecbc.png)
+![](http://grabilla.com/05212-1adb0c7f-ede9-4dc3-acdb-0b07ea1eecbc.png)  
+
+
+Ahora vamos a añadir un nuevo fichero con un desplegable.  
+
+Para ello hemos de añadir este código al archivo _header 
+
+![](http://grabilla.com/05212-c5136a94-1bf7-489b-ae22-a9dd96b1595c.png)
+
+que debe quedar de este modo:  
+
+![](http://grabilla.com/05212-538ef3bf-52eb-45e9-ac80-d41023688a16.png)
+
+Si guardamos y refrescamos el navegador nos aparecerá lo siguiente  
+
+![](http://grabilla.com/05212-c5aabbf9-77c9-4f4f-a1e8-f594e99dcae9.png)
+
+Para que se despliegue el menú PHP hay que copiar <script src = "jquery.js"></script>  
+en la fila anterior de <script src="js/bootstrap.min.js"></script>  
+
+![](http://grabilla.com/05212-317614bc-5627-45fa-bf5d-3043fd4e7d3f.png)
