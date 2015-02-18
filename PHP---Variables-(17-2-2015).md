@@ -3,6 +3,14 @@ Para comenzar hemos de crear un documento en html que vamos a llamar **index.php
 
 ![](http://grabilla.com/05211-d58e7a43-1332-41da-8741-6f3ea7f38733.png)
 
+Para ello, en el entorno gráfico de Guadalinex vamos a:  
+
+MI EQUIPO -- SISTEMA -- VAR/WWW/HTML/  
+
+Dentro de la carpeta HTML hacemos clic con el botón derecho -- CREAR ARCHIVO NUEVO  
+
+Dentro del nuevo documento ya podemos empezar a escribir.  
+
 Con PHP podemos crear una web dinámica.
 
 ![](http://grabilla.com/05211-f68d1c5e-53f4-48c2-9648-ffeaec7816ff.png)
