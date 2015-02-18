@@ -6,6 +6,8 @@ También abrimos SUBLIME TEXT:
 
 Según podemos ver en el archivo anterior el servidor donde está alojado es Guadalinex-11.  
 
+Ahora creamos un archivo nuevo (bt. dr) que llamaremos _header  
+
 ![](http://grabilla.com/05212-4df815b9-616e-4033-8500-f72e25d18f95.png)
 
 ![](http://grabilla.com/05212-8ce69305-b96f-48dd-96a4-e93efc49e99a.png)
