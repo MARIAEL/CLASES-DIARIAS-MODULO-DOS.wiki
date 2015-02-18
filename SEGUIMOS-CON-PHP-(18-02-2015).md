@@ -71,3 +71,5 @@ También podemos hacer cadenas de texto:
 Y operaciones matemáticas  
 
 ![](http://grabilla.com/05212-aea44c5f-f2a5-4a8d-9f41-d437489a8457.png)
+
+![](http://grabilla.com/05212-2eb887fe-70bb-436c-83ba-2509f34ab221.png)
