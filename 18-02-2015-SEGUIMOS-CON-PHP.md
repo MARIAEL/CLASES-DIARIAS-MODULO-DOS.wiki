@@ -15,7 +15,12 @@ En él hemos de pegar el código de navegación, que obtendremos de otro proyect
 
 El código CDN lo hemos de buscar en la web de Bootstrap  
 
+
 ![](http://grabilla.com/05212-8882dc77-2a42-4113-9a77-3e81cc2e526a.png) 
+
+Este código es el que hace que la web que estamos creando tenga esta cabecera:  
+
+![](http://grabilla.com/05212-dbcfcfb3-11d7-45d1-aad4-76c9a843f61f.png)
 
 Creamos otro archivo que llamaremos _footer que debe quedar así  
 
@@ -32,4 +37,4 @@ http://192.168.1.85/ifct0509
 Si está todo correcto nos debe aparecer lo siguiente:  
 
 
-![]()
+![](http://grabilla.com/05212-1adb0c7f-ede9-4dc3-acdb-0b07ea1eecbc.png)
