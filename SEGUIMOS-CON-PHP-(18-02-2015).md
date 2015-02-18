@@ -32,7 +32,7 @@ De este modo tendremos ya preparados los dos archivos a los que habrá que acudi
 
 Para comprobar que funciona nos vamos al navegador y ponemos  
 
-http://192.168.1.85/ifct0509  
+http://192.168.1.85/IFCT0509 (Esto es la IP del servidor donde lo tenemos alojado y la carpeta donde esta guardado)   
 
 Si está todo correcto nos debe aparecer lo siguiente:  
 
