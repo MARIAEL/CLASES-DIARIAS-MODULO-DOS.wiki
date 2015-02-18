@@ -54,7 +54,16 @@ Si guardamos y refrescamos el navegador nos aparecerá lo siguiente
 
 ![](http://grabilla.com/05212-c5aabbf9-77c9-4f4f-a1e8-f594e99dcae9.png)
 
-Para que se despliegue el menú PHP hay que copiar <script src = "jquery.js"></script>  
-en la fila anterior de <script src="js/bootstrap.min.js"></script>  
+Para que se despliegue el menú PHP hay que copiar <script src = "jquery.js"></script>   
+
+en la fila anterior de <script src="js/bootstrap.min.js"></script>   
 
 ![](http://grabilla.com/05212-317614bc-5627-45fa-bf5d-3043fd4e7d3f.png)
+
+Ahora creamos un nuevo archivo (sobre el proyecto ifct0509 bt. dr. y crear archivo nuevo)  
+
+Lo nombramos tiposdedatos.php , guardamos y copiamos lo que tenemos en el archivo index.php  
+
+También podemos hacer cadenas de texto:  
+
+![](http://grabilla.com/05212-cf702789-9a77-4054-a1e4-40fc4f7792a9.png)
