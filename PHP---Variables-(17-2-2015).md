@@ -1,3 +1,6 @@
+
+Para comenzar hemos de crear un documento en html que vamos a llamar **index.php**  
+
 ![](http://grabilla.com/05211-d58e7a43-1332-41da-8741-6f3ea7f38733.png)
 
 Con PHP podemos crear una web dinámica.
@@ -8,7 +11,7 @@ Con PHP podemos crear una web dinámica.
 
 ![](http://grabilla.com/05211-a7c3bcd7-087e-407d-a924-7e582a8256e5.png)
 
-Para romper la línea pones <br>  
+Para romper la línea pones **<br>**    
 
 También podemos hacer operaciones:  
 
@@ -20,9 +23,9 @@ PHP es dinámico, mientras que html es estático.
 
 Hacer cuadro browser  
 
-Ahora vamos a ver variables:  
+Ahora vamos a ver otras variables:  
 
 ![](http://grabilla.com/05211-ad5ea713-1e03-43ea-b95c-806553ab3079.png)
 
-Cuando ponemos $frase estamos incluyendo una variable dentro de otra variable.  
+Cuando ponemos **$frase** estamos incluyendo una variable dentro de otra variable.  
 
