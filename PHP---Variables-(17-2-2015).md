@@ -5,7 +5,7 @@ Para comenzar hemos de crear un documento en html que vamos a llamar **index.php
 
 Para ello, en el entorno gráfico de Guadalinex vamos a:  
 
-MI EQUIPO -- SISTEMA -- VAR/WWW/HTML/  
+MI EQUIPO -- SISTEMA -- Var/www/html  
 
 Dentro de la carpeta HTML hacemos clic con el botón derecho -- CREAR ARCHIVO NUEVO  
 
@@ -19,7 +19,7 @@ Con PHP podemos crear una web dinámica.
 
 ![](http://grabilla.com/05211-a7c3bcd7-087e-407d-a924-7e582a8256e5.png)
 
-Para romper la línea pones **<br>**    
+Para romper la línea ponemos    ![](http://grabilla.com/05212-61123657-75de-4681-8d75-7fd343fa7734.png)    
 
 También podemos hacer operaciones:  
 
@@ -29,7 +29,7 @@ PHP es dinámico, mientras que html es estático.
 
 ![](http://grabilla.com/05211-e6b69f00-4ff5-4b44-bb54-aec2647fe6eb.png)
 
-Hacer cuadro browser  
+![](http://grabilla.com/05212-5d023931-b0af-4557-8d4e-137f77610368.png)
 
 Ahora vamos a ver otras variables:  
 
