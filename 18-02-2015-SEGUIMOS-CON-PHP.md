@@ -9,9 +9,13 @@ Según podemos ver en el archivo anterior el servidor donde está alojado es Gua
 Ahora creamos un archivo nuevo (bt. dr) que llamaremos _header  
 Es importante que lo nombremos empezando por _ para que nos los ordene en el menú de la izquierda pues vamos a utilizarlos en numerosas ocasiones.  
 
-![](http://grabilla.com/05212-3722fb92-5e95-4492-84c6-4f990514f5ee.png)
+![](http://grabilla.com/05212-a200d933-0eab-4af9-9fdd-1f228d0e42c2.png)
 
-En él hemos de pegar el código de navegación, que obtendremos de otro proyecto que ya tengamos hecho de otro día.  
+En él hemos de pegar el código de navegación, que obtendremos de otro proyecto que ya tengamos hecho de otro día. 
+
+El código CDN lo hemos de buscar en la web de Bootstrap  
+
+![](http://grabilla.com/05212-8882dc77-2a42-4113-9a77-3e81cc2e526a.png) 
 
 Creamos otro archivo que llamaremos _footer que debe quedar así  
 
