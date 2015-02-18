@@ -8,11 +8,15 @@ Según podemos ver en el archivo anterior el servidor donde está alojado es Gua
 
 Ahora creamos un archivo nuevo (bt. dr) que llamaremos _header  
 
-![](http://grabilla.com/05212-5a430923-dccf-4134-b86f-1703ea77419e.png)
+![](http://grabilla.com/05212-3722fb92-5e95-4492-84c6-4f990514f5ee.png)
 
 En él hemos de pegar el código de navegación, que obtendremos de otro proyecto que ya tengamos hecho de otro día.  
 
-![](http://grabilla.com/05212-8ce69305-b96f-48dd-96a4-e93efc49e99a.png)
+Creamos otro archivo que llamaremos footer  
+
+![](http://grabilla.com/05212-75f02f72-6656-4a23-8ffa-72c86a3403d0.png)
+
+De este modo tendremos ya preparados los dos archivos a los que habrá que acudir desde cada nuevo archivo con contenido que creemos.  
 
 ![](http://grabilla.com/05212-23ae750c-3db7-4d63-ae85-520e0113961c.png)
 
