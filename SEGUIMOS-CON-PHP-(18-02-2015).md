@@ -67,3 +67,7 @@ Lo nombramos tiposdedatos.php , guardamos y copiamos lo que tenemos en el archiv
 También podemos hacer cadenas de texto:  
 
 ![](http://grabilla.com/05212-cf702789-9a77-4054-a1e4-40fc4f7792a9.png)
+
+Y operaciones matemáticas  
+
+![](http://grabilla.com/05212-aea44c5f-f2a5-4a8d-9f41-d437489a8457.png)
