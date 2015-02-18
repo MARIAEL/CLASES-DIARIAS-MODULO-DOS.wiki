@@ -24,7 +24,7 @@ Este código es el que hace que la web que estamos creando tenga esta cabecera:
 
 Creamos otro archivo que llamaremos _footer que debe quedar así  
 
-![](http://grabilla.com/05212-75f02f72-6656-4a23-8ffa-72c86a3403d0.png)
+![](http://grabilla.com/05212-a03dd9d6-cb72-4b0b-b6d1-0f45d2ce4039.png)
 
 De este modo tendremos ya preparados los dos archivos a los que habrá que acudir desde cada nuevo archivo con su contenido específico.  
 
