@@ -21,4 +21,11 @@ De este modo tendremos ya preparados los dos archivos a los que habrá que acudi
 
 ![](http://grabilla.com/05212-9772202b-9dec-488e-8424-5f2429d49ad3.png)
 
-![](http://grabilla.com/05212-6df971d1-f43a-4ba0-8b01-bfcc7725a276.png)
+Para comprobar que funciona nos vamos al navegador y ponemos  
+
+http://192.168.1.85/ifct0509  
+
+Si está todo correcto nos debe aparecer lo siguiente:  
+
+
+![]()
