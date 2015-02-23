@@ -16,7 +16,6 @@ Buscamos en el navegador el código de fecha en php y lo ponemos en el archivo p
 ![](http://grabilla.com/05217-34ce7651-4dcc-4cc3-9b40-dab699008b44.png)
 
 
-
 #Tu nombre tiene x caracteres  
 
 Buscamos en internet el código de contar caracteres en php (interesante http://php.net)  
@@ -38,6 +37,8 @@ Hemos de buscar en internet el comando para que nos cambie a mayúsculas todas l
 ![](http://grabilla.com/05217-e519553d-0246-458e-b3d9-b0b9ad9b9abf.png)
 
 
+Lo ponemos en sublime text y guardamos  
 
+![](http://grabilla.com/05217-85969cf5-fe5f-4d6a-a7ba-c7c694fa6ccd.png)
 
 
