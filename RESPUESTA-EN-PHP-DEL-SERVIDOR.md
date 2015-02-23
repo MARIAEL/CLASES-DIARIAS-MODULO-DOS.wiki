@@ -9,3 +9,10 @@ Tu nombre tiene X caracteres
 Te llamas ______ (mayúsculas)  
 Tienes x años.  
 
+#Fecha  
+
+Buscamos en el navegador el código de fecha en php y lo ponemos en el archivo procesa_datos.php  
+
+
+![](http://grabilla.com/05217-34ce7651-4dcc-4cc3-9b40-dab699008b44.png)
+
