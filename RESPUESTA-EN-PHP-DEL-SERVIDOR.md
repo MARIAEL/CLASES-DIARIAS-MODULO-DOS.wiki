@@ -42,3 +42,8 @@ Lo ponemos en sublime text y guardamos
 ![](http://grabilla.com/05217-85969cf5-fe5f-4d6a-a7ba-c7c694fa6ccd.png)
 
 
+#Tienes x años.  
+
+Tenemos que crear en el formulario el input del año de nacimiento.  
+
+
