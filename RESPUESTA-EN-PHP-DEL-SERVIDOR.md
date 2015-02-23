@@ -18,5 +18,13 @@ Buscamos en el navegador el código de fecha en php y lo ponemos en el archivo p
 
 #Tu nombre tiene x caracteres  
 
+Buscamos en internet el código de contar caracteres en php (interesante http://php.net)  
+
+![](http://grabilla.com/05217-705e073a-926f-4fa9-9ea4-61eca6e4a6bd.png)
+
+
+![](http://grabilla.com/05217-b1b22a92-92df-4c78-bbf2-e4ac0f250a2c.png)  
+
+
 
 
