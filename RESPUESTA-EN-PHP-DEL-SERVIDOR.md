@@ -45,5 +45,20 @@ Lo ponemos en sublime text y guardamos
 #Tienes x años.  
 
 Tenemos que crear en el formulario el input del año de nacimiento.  
+Para ello buscamos el comando en internet:  
+
+![](http://grabilla.com/05217-49155bcd-3c12-4e4d-9cb6-1255f8e5eb6e.png)
+
+y creamos el input en el formulario   
+
+![](http://grabilla.com/05217-24b09da1-1c4e-4251-8493-3f06fedaf1b8.png)
+
+Ya tenemos el formulario con la fecha de nacimiento  
+
+![](http://grabilla.com/05217-5ebfe0fd-c37c-4dc6-a05b-85c655d2fef6.png)
+
+Ahora hemos de buscar en internet el código php para hacer ejecutable la función  
+
+
 
 
