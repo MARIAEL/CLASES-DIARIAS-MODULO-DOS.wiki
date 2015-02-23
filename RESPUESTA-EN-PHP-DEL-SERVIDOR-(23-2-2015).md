@@ -62,5 +62,10 @@ Ahora hemos de buscar en internet el c√≥digo php para hacer ejecutable la funci√
 Dejamos pendiente de que el profesor nos explique las funciones.  
 
 
+# Vamos a crear un checkbox que venga de ACEPTAR LAS CONDICIONES  
 
+Para ello hemos de crear un input en primer lugar en el archivo login:  
 
+![](http://grabilla.com/05217-288d78e4-b207-4c4f-abfe-51bd7fab6311.png)
+
+![](http://grabilla.com/05217-75e33e85-520b-4746-bb0d-d4ff9a27afed.png)
