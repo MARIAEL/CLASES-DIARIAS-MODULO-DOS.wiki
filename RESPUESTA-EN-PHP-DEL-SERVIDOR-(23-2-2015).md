@@ -68,4 +68,10 @@ Para ello hemos de crear un input en primer lugar en el archivo login:
 
 ![](http://grabilla.com/05217-288d78e4-b207-4c4f-abfe-51bd7fab6311.png)
 
-![](http://grabilla.com/05217-75e33e85-520b-4746-bb0d-d4ff9a27afed.png)
+Ya nos sale el checkbox ACEPTAR LAS CONDICIONES  
+
+![](http://grabilla.com/05217-75e33e85-520b-4746-bb0d-d4ff9a27afed.png)  
+
+Ahora hay que ir al archivo procesa_datos para darle el código oportuno y que realice la función de checkbox  
+
+
