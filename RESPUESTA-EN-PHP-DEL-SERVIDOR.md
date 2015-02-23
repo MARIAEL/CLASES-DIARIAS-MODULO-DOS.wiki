@@ -13,8 +13,9 @@ Tienes x años.
 
 Buscamos en el navegador el código de fecha en php y lo ponemos en el archivo procesa_datos.php  
 
-
 ![](http://grabilla.com/05217-34ce7651-4dcc-4cc3-9b40-dab699008b44.png)
+
+
 
 #Tu nombre tiene x caracteres  
 
@@ -28,6 +29,14 @@ Buscamos en internet el código de contar caracteres en php (interesante http://
 Y el servidor nos devolverá esto:  
 
 ![](http://grabilla.com/05217-81e76171-0c89-4767-84c6-3aedc5a6727e.png)
+
+
+#Te llamas ______ (mayúsculas) 
+
+Hemos de buscar en internet el comando para que nos cambie a mayúsculas todas las letras del nombre.  
+
+![](http://grabilla.com/05217-e519553d-0246-458e-b3d9-b0b9ad9b9abf.png)
+
 
 
 
