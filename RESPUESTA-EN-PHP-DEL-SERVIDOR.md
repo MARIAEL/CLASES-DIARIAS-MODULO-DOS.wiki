@@ -25,6 +25,10 @@ Buscamos en internet el código de contar caracteres en php (interesante http://
 
 ![](http://grabilla.com/05217-b1b22a92-92df-4c78-bbf2-e4ac0f250a2c.png)  
 
+Y el servidor nos devolverá esto:  
+
+![](http://grabilla.com/05217-81e76171-0c89-4767-84c6-3aedc5a6727e.png)
+
 
 
 
