@@ -59,6 +59,8 @@ Ya tenemos el formulario con la fecha de nacimiento
 
 Ahora hemos de buscar en internet el código php para hacer ejecutable la función  
 
+Dejamos pendiente de que el profesor nos explique las funciones.  
+
 
 
 
