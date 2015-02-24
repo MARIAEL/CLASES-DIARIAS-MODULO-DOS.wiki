@@ -35,7 +35,7 @@ Ponemos antes del header un <?php que contenga los if
 
 ![](http://grabilla.com/05218-d560c52a-7550-4196-b899-30ba5133c70d.png)
 
-A continuación ponemos los input correspondientes para ejecute la función:  
+A continuación ponemos los input correspondientes para que ejecute la función:  
 
 
 ![](http://grabilla.com/05218-02d85bf3-4986-49c0-bf97-1d7ae308aaaa.png)
