@@ -13,3 +13,8 @@ Este es el esquema básico de cualquier condicional, sin el cual no podria funci
 
 
 ![](http://grabilla.com/05218-788c5043-eb97-4a45-85ea-725df5eb78ea.png)
+
+Ahora vamos a hacerlo para que tengamos tanto el formulario como la función en el mismo archivo:  
+
+
+![](http://grabilla.com/05218-fe89a759-d5b3-451c-8dd3-606d0cd9a717.png)
