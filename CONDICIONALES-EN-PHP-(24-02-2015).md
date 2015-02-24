@@ -9,7 +9,10 @@ Este es el esquema básico de cualquier condicional, sin el cual no podria funci
 ![](http://grabilla.com/05218-6d3565e0-c53c-4d9a-8852-8c85a1116969.png)
 
 
-Vamos a crear un formulario en el que vamos a poner una función.  
+Vamos a crear un formulario en el que vamos a poner una función. 
+
+![](http://grabilla.com/05218-4b5562d3-5d19-4e80-8725-6902bfe62d7d.png)
+ 
 Creamos dos archivos uno en el que creamos el formulario y otro que será al que acude en busca de la función.  
 
 
