@@ -31,3 +31,5 @@ Ahora vamos a poner un nuevo botón que nos calcule el coseno de a
 ![](http://grabilla.com/05218-84df7fcb-9c6f-46ff-b910-8146fc8058d2.png)
 
 ![](http://grabilla.com/05218-d560c52a-7550-4196-b899-30ba5133c70d.png)
+
+![](http://grabilla.com/05218-02d85bf3-4986-49c0-bf97-1d7ae308aaaa.png)
