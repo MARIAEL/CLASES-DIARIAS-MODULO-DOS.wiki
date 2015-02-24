@@ -25,3 +25,9 @@ Ahora vamos a hacerlo para que tengamos tanto el formulario como la función en 
 
 
 ![](http://grabilla.com/05218-fe89a759-d5b3-451c-8dd3-606d0cd9a717.png)
+
+Ahora vamos a poner un nuevo botón que nos calcule el coseno de a  
+
+![](http://grabilla.com/05218-84df7fcb-9c6f-46ff-b910-8146fc8058d2.png)
+
+![](http://grabilla.com/05218-d560c52a-7550-4196-b899-30ba5133c70d.png)
