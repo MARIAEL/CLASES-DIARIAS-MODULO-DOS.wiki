@@ -33,7 +33,7 @@ Ahora vamos a poner un nuevo botón que nos calcule el coseno de "a"
 
 Ponemos antes del header un <?php que contenga los if  
 
-![](http://grabilla.com/05218-d560c52a-7550-4196-b899-30ba5133c70d.png)
+![](http://grabilla.com/05218-27ca3103-539a-4688-ab9f-5be7311c603b.png)
 
 A continuación ponemos los input correspondientes para que ejecute la función:  
 
