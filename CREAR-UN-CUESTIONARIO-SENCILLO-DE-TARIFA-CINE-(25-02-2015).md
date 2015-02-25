@@ -12,4 +12,4 @@ Tras especificar los condicionales obtendremos el siguiente cuestionario, de mod
 ![](http://grabilla.com/05219-b8aa01b4-1374-4e72-8776-5ad76023b46c.png)
 
 
-![](http://grabilla.com/05219-9d53414d-118c-4b64-bd3a-14cdee5f80a9.png)
+![](http://grabilla.com/05219-200f8273-19ae-43f7-b70d-a8e56cc9763a.png)
