@@ -13,3 +13,7 @@ Tras especificar los condicionales obtendremos el siguiente cuestionario, de mod
 
 
 ![](http://grabilla.com/05219-200f8273-19ae-43f7-b70d-a8e56cc9763a.png)
+
+También podemos poner distintas tarifas:  
+
+![](http://grabilla.com/05219-edeb122b-f58c-4f36-afb3-b5340391856b.png)
