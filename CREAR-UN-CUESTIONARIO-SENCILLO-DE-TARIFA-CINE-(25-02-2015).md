@@ -17,3 +17,8 @@ Tras especificar los condicionales obtendremos el siguiente cuestionario, de mod
 También podemos poner distintas tarifas:  
 
 ![](http://grabilla.com/05219-60b932b3-fddd-4a40-b0aa-7d62d07df405.png)
+
+
+![](http://grabilla.com/05219-af77a693-2eae-436b-ae6a-0a31f8138383.png)
+
+![](http://grabilla.com/05219-74bd5e2a-44b3-4f8e-87d9-4450ece2fc23.png)
